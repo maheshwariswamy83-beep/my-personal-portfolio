@@ -1,0 +1,251 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f8f6f1;
+    color: #252b35;
+    font-family: 'DM Sans', sans-serif;
+}
+
+/* Navigation */
+header {
+    padding: 22px 8%;
+    background: #f8f6f1;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    color: #26364a;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 28px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #414956;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #b47752;
+}
+
+/* Home */
+#home {
+    min-height: 75vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    text-align: left;
+    padding: 100px 12%;
+    background: #eae7df;
+}
+
+#home h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 55px;
+    color: #26364a;
+    margin-bottom: 15px;
+}
+
+#home h2 {
+    font-size: 22px;
+    font-weight: 500;
+    color: #a46c4c;
+}
+
+#home p {
+    margin: 20px 0 30px;
+    line-height: 1.8;
+    color: #59616c;
+}
+
+#home a {
+    background: #26364a;
+    color: white;
+    text-decoration: none;
+    padding: 13px 28px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+#home a:hover {
+    background: #a46c4c;
+}
+
+/* All sections */
+section:not(#home) {
+    padding: 85px 12%;
+}
+
+section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 34px;
+    color: #26364a;
+    margin-bottom: 25px;
+}
+
+section p {
+    color: #606873;
+    line-height: 1.9;
+}
+
+/* Skills */
+#skills p {
+    display: inline-block;
+    background: #eae7df;
+    padding: 16px 25px;
+    border-radius: 8px;
+    color: #26364a;
+}
+
+/* Projects */
+#projects {
+    background: #eeece6;
+}
+
+#projects p {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    border-left: 4px solid #a46c4c;
+    margin-bottom: 15px;
+}
+
+/* Contact */
+#contact button {
+    margin-top: 20px;
+    padding: 13px 28px;
+    background: #26364a;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+#contact button:hover {
+    background: #a46c4c;
+}
+
+/* Footer */
+footer {
+    background: #26364a;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Mobile responsive */
+@media (max-width: 650px) {
+    nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav ul {
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    #home {
+        padding: 80px 8%;
+    }
+
+    #home h1 {
+        font-size: 38px;
+    }
+
+    #home h2 {
+        font-size: 18px;
+    }
+
+    section:not(#home) {
+        padding: 60px 8%;
+    }
+}
+.contact-links {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
+
+.contact-links a {
+    text-decoration: none;
+    background-color: #172B3A;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.contact-links a:hover {
+    background-color: #A88968;
+    transform: translateY(-3px);
+}
+/* Responsive Design */
+
+@media screen and (max-width: 768px) {
+
+    nav {
+        flex-wrap: wrap;
+        gap: 12px;
+        padding: 15px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    section {
+        padding: 40px 20px;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+    .skills-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .skill {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .contact-links {
+        flex-direction: column;
+        align-items: center;
+    }
+}
