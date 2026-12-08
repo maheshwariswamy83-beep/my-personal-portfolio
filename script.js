@@ -16,7 +16,7 @@ if (contactForm) {
         formStatus.textContent = "Sending...";
 
         try {
-            const response = await fetch("http://localhost:3000/contact", {
+            const response = await fetch("https://my-personal-portfolio-1-0lac.onrender.com/contact",{
                 method: "POST",
                 headers: {
                     "Content-Type": "application/json"
